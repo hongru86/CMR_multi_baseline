@@ -1,0 +1,18 @@
+# requirements.txt
+# Core dependencies for multi-dataset ResUNet++ cardiac MRI segmentation.
+#
+# Install with:  pip install -r requirements.txt
+
+# Deep learning
+torch>=1.12.0
+
+# Medical image I/O
+nibabel>=5.0.0
+
+# Scientific stack
+numpy>=1.24.0
+scipy>=1.10.0
+matplotlib>=3.7.0
+
+# Optional (training utilities)
+tqdm>=4.65.0
